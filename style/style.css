@@ -25,3 +25,35 @@ img{
     gap: 5px;
 
 }
+
+
+
+/* Responsive Media Quray */
+
+@media screen and (max-width:576px) {
+
+    .row{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .second-collage{
+        grid-template-columns: 1fr;
+    }
+    
+}
+
+
+/* medium devices */
+
+@media screen and (min-width:577px) and (max-width:992px) {
+
+   .row{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .second-collage{
+        grid-template-columns: 1fr;
+    }
+}
